@@ -48,3 +48,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-11-28 | 用程式解圖形題 | [arXiv 2611.34813](https://arxiv.org/abs/2611.34813) | — / — | [2026-11-28_SolveVisionCode](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-11-28_SolveVisionCode) |
 | 2026-11-29 | 排行榜第1名真的更準嗎？ | [arXiv 2611.31619](https://arxiv.org/abs/2611.31619) | — / — | [2026-11-29_Vernier](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-11-29_Vernier) |
 | 2026-11-30 | DRBenchPro｜AI 研究查得多深？ | [arXiv 2611.34852](https://arxiv.org/abs/2611.34852) | — / — | [2026-11-30_DRBenchPro](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-11-30_DRBenchPro) |
+| 2026-12-02 | DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video | [arXiv 2611.40972](https://arxiv.org/abs/2611.40972) | — / — | [2026-12-02_DriveStreamBench](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-02_DriveStreamBench) |
