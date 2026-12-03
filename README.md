@@ -70,3 +70,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-03 | VERVE / 圖裡真的有嗎？ | [arXiv 2612.00589](https://arxiv.org/abs/2612.00589) | — / — | [2026-12-03_VERVE](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_VERVE) |
 | 2026-12-03 | KEEP / 每次回覆該留哪些專家？ | [arXiv 2611.36547](https://arxiv.org/abs/2611.36547) | — / — | [2026-12-03_KEEP](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_KEEP) |
 | 2026-12-03 | WeGen2 / 同一模型看圖、畫圖與改圖 | [arXiv 2612.01618](https://arxiv.org/abs/2612.01618) | — / — | [2026-12-03_WeGen2](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WeGen2) |
+| 2026-12-03 | World Turing Machine / 用記憶猜房間的新視角 | [arXiv 2612.00140](https://arxiv.org/abs/2612.00140) | — / — | [2026-12-03_WorldTuringMachine](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WorldTuringMachine) |
