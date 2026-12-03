@@ -65,3 +65,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-03 | WASP｜電影口味變了，模型怎麼跟上？ | [arXiv 2611.30134](https://arxiv.org/abs/2611.30134) | — / — | [2026-12-03_WASP](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WASP) |
 | 2026-12-03 | WAMderer｜給起點和終點，想像中間路線 | [arXiv 2612.04359](https://arxiv.org/abs/2612.04359) | — / — | [2026-12-03_WAMderer](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WAMderer) |
 | 2026-12-04 | Quartet4D｜同一段移動，方向怎麼不同？ | [arXiv 2612.04349](https://arxiv.org/abs/2612.04349) | — / — | [2026-12-04_Quartet4D](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-04_Quartet4D) |
+| 2026-12-03 | JeVLM｜看影片時，何時要補看？ | [arXiv 2612.04177](https://arxiv.org/abs/2612.04177) | — / — | [2026-12-03_JeVLM](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_JeVLM) |
