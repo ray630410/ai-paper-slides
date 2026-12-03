@@ -68,3 +68,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-03 | JeVLM｜看影片時，何時要補看？ | [arXiv 2612.04177](https://arxiv.org/abs/2612.04177) | — / — | [2026-12-03_JeVLM](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_JeVLM) |
 | 2026-12-03 | Neso｜模型怎麼學會用機械臂？ | [arXiv 2612.02557](https://arxiv.org/abs/2612.02557) | — / — | [2026-12-03_Neso](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_Neso) |
 | 2026-12-03 | VERVE / 圖裡真的有嗎？ | [arXiv 2612.00589](https://arxiv.org/abs/2612.00589) | — / — | [2026-12-03_VERVE](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_VERVE) |
+| 2026-12-03 | KEEP / 每次回覆該留哪些專家？ | [arXiv 2611.36547](https://arxiv.org/abs/2611.36547) | — / — | [2026-12-03_KEEP](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_KEEP) |
