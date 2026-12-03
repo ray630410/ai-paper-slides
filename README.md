@@ -63,3 +63,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-03 | PaddleOCR-VL-1.8｜手機拍歪的文件怎麼看？ | [arXiv 2612.04209](https://arxiv.org/abs/2612.04209) | — / — | [2026-12-03_PaddleOCRVL18](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_PaddleOCRVL18) |
 | 2026-12-03 | DiffusionPOND｜少步生成怎麼練得更好？ | [arXiv 2612.03900](https://arxiv.org/abs/2612.03900) | — / — | [2026-12-03_DiffusionPOND](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_DiffusionPOND) |
 | 2026-12-03 | WASP｜電影口味變了，模型怎麼跟上？ | [arXiv 2611.30134](https://arxiv.org/abs/2611.30134) | — / — | [2026-12-03_WASP](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WASP) |
+| 2026-12-03 | WAMderer｜給起點和終點，想像中間路線 | [arXiv 2612.04359](https://arxiv.org/abs/2612.04359) | — / — | [2026-12-03_WAMderer](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WAMderer) |
