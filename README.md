@@ -59,3 +59,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-03 | Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors | [arXiv 2612.01153](https://arxiv.org/abs/2612.01153) | — / — | [2026-12-03_VIMC](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_VIMC) |
 | 2026-12-03 | AgentAssemble｜讓模型學會裝鉸鏈 | [arXiv 2611.40798](https://arxiv.org/abs/2611.40798) | — / — | [2026-12-03_AgentAssemble](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_AgentAssemble) |
 | 2026-12-03 | Beers｜讓看圖模型也能畫圖 | [arXiv 2612.03216](https://arxiv.org/abs/2612.03216) | — / — | [2026-12-03_Beers](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_Beers) |
+| 2026-12-03 | PROPS｜下一幕還記得新道具嗎？ | [arXiv 2611.29665](https://arxiv.org/abs/2611.29665) | — / — | [2026-12-03_PROPS](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_PROPS) |
