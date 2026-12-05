@@ -20,6 +20,7 @@ Each release’s Source code archives are added automatically by GitHub and cont
 
 | 日期 Date | 論文 Paper | arXiv | YouTube | 下載 Download |
 |---|---|---|---|---|
+| 2026-12-06 | Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing | [arXiv 2612.06310](https://arxiv.org/abs/2612.06310) | — / — | [2026-12-06_DivideAccelerate](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-06_DivideAccelerate) |
 | 2026-12-01 | EponaX: Recipes for Training and Deploying World-Action Models in the Real World | [arXiv 2611.35081](https://arxiv.org/abs/2611.35081) | [中文](https://youtu.be/q2SsoPC7OLM) / [English](https://youtu.be/Eoq2ao9F50o) | [2026-12-01_EponaX](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-01_EponaX) |
 | 2026-12-01 | MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve? | [arXiv 2611.32172](https://arxiv.org/abs/2611.32172) | [中文](https://youtu.be/C58midc3iF8) / [English](https://youtu.be/lYW7vlilpSw) | [2026-12-01_CameraLogBench](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-01_CameraLogBench) |
 | 2026-11-14 | TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents | [arXiv 2610.22732](https://arxiv.org/abs/2610.22732) | [中文](https://youtu.be/a5VKqcgm140) / [English](https://youtu.be/3VZ6R3kjnJY) | [2026-11-14_TokenEconomizer](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-11-14_TokenEconomizer) |
