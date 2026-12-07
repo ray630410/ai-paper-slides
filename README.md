@@ -20,7 +20,7 @@ Each release’s Source code archives are added automatically by GitHub and cont
 
 | 日期 Date | 論文 Paper | arXiv | YouTube | 下載 Download |
 |---|---|---|---|---|
-| 2026-12-08 | Probing Pretrained Image Generators for Universal Vision Tasks | [arXiv 2612.04585](https://arxiv.org/abs/2612.04585) | — / — | [2026-12-08_VisionProbe](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-08_VisionProbe) |
+| 2026-12-08 | VisionProbe / 給影像模型看示範 | [arXiv 2612.04585](https://arxiv.org/abs/2612.04585) | — / — | [2026-12-08_VisionProbe](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-08_VisionProbe) |
 | 2026-12-07 | Rethinking Text Simplification Evaluation as Preference Learning | [arXiv 2612.06254](https://arxiv.org/abs/2612.06254) | — / — | [2026-12-07_SimpleScore](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-07_SimpleScore) |
 | 2026-12-06 | Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing | [arXiv 2612.06310](https://arxiv.org/abs/2612.06310) | — / — | [2026-12-06_DivideAccelerate](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-06_DivideAccelerate) |
 | 2026-12-01 | EponaX: Recipes for Training and Deploying World-Action Models in the Real World | [arXiv 2611.35081](https://arxiv.org/abs/2611.35081) | [中文](https://youtu.be/q2SsoPC7OLM) / [English](https://youtu.be/Eoq2ao9F50o) | [2026-12-01_EponaX](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-01_EponaX) |
@@ -70,7 +70,7 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-04 | Quartet4D｜同一段移動，方向怎麼不同？ | [arXiv 2612.04349](https://arxiv.org/abs/2612.04349) | — / — | [2026-12-04_Quartet4D](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-04_Quartet4D) |
 | 2026-12-03 | JeVLM｜看影片時，何時要補看？ | [arXiv 2612.04177](https://arxiv.org/abs/2612.04177) | — / — | [2026-12-03_JeVLM](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_JeVLM) |
 | 2026-12-03 | Neso｜模型怎麼學會用機械臂？ | [arXiv 2612.02557](https://arxiv.org/abs/2612.02557) | — / — | [2026-12-03_Neso](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_Neso) |
-| 2026-12-03 | VERVE / 圖裡真的有嗎？ | [arXiv 2612.00589](https://arxiv.org/abs/2612.00589) | — / — | [2026-12-03_VERVE](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_VERVE) |
+| 2026-12-03 | VERVE / 圖裡真的有嗎？ | [arXiv 2612.00589](https://arxiv.org/abs/2612.00589) | [中文](https://youtu.be/IsJcSmeL2gE) / [English](https://youtu.be/qz2HGhNwZtM) | [2026-12-03_VERVE](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_VERVE) |
 | 2026-12-03 | KEEP / 每次回覆該留哪些專家？ | [arXiv 2611.36547](https://arxiv.org/abs/2611.36547) | — / — | [2026-12-03_KEEP](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_KEEP) |
 | 2026-12-03 | WeGen2 / 同一模型看圖、畫圖與改圖 | [arXiv 2612.01618](https://arxiv.org/abs/2612.01618) | — / — | [2026-12-03_WeGen2](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WeGen2) |
 | 2026-12-03 | World Turing Machine / 用記憶猜房間的新視角 | [arXiv 2612.00140](https://arxiv.org/abs/2612.00140) | — / — | [2026-12-03_WorldTuringMachine](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WorldTuringMachine) |
