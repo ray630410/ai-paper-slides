@@ -20,6 +20,7 @@ Each release’s Source code archives are added automatically by GitHub and cont
 
 | 日期 Date | 論文 Paper | arXiv | YouTube | 下載 Download |
 |---|---|---|---|---|
+| 2026-12-08 | Probing Pretrained Image Generators for Universal Vision Tasks | [arXiv 2612.04585](https://arxiv.org/abs/2612.04585) | — / — | [2026-12-08_VisionProbe](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-08_VisionProbe) |
 | 2026-12-07 | Rethinking Text Simplification Evaluation as Preference Learning | [arXiv 2612.06254](https://arxiv.org/abs/2612.06254) | — / — | [2026-12-07_SimpleScore](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-07_SimpleScore) |
 | 2026-12-06 | Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing | [arXiv 2612.06310](https://arxiv.org/abs/2612.06310) | — / — | [2026-12-06_DivideAccelerate](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-06_DivideAccelerate) |
 | 2026-12-01 | EponaX: Recipes for Training and Deploying World-Action Models in the Real World | [arXiv 2611.35081](https://arxiv.org/abs/2611.35081) | [中文](https://youtu.be/q2SsoPC7OLM) / [English](https://youtu.be/Eoq2ao9F50o) | [2026-12-01_EponaX](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-01_EponaX) |
