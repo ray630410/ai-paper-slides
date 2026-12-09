@@ -20,7 +20,7 @@ Each release’s Source code archives are added automatically by GitHub and cont
 
 | 日期 Date | 論文 Paper | arXiv | YouTube | 下載 Download |
 |---|---|---|---|---|
-| 2026-12-10 | Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion | [arXiv 2612.05042](https://arxiv.org/abs/2612.05042) | — / — | [2026-12-10_EffectAwareLayers](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-10_EffectAwareLayers) |
+| 2026-12-10 | EffectAwareLayers / 移走杯子，也要處理倒影 | [arXiv 2612.05042](https://arxiv.org/abs/2612.05042) | — / — | [2026-12-10_EffectAwareLayers](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-10_EffectAwareLayers) |
 | 2026-12-09 | CostAwareRouting / 怎麼替每筆請求選模型 | [arXiv 2612.07500](https://arxiv.org/abs/2612.07500) | — / — | [2026-12-09_CostAwareRouting](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-09_CostAwareRouting) |
 | 2026-12-08 | VisionProbe / 給影像模型看示範 | [arXiv 2612.04585](https://arxiv.org/abs/2612.04585) | — / — | [2026-12-08_VisionProbe](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-08_VisionProbe) |
 | 2026-12-07 | Rethinking Text Simplification Evaluation as Preference Learning | [arXiv 2612.06254](https://arxiv.org/abs/2612.06254) | — / — | [2026-12-07_SimpleScore](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-07_SimpleScore) |
@@ -76,4 +76,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-03 | KEEP / 每次回覆該留哪些專家？ | [arXiv 2611.36547](https://arxiv.org/abs/2611.36547) | [中文](https://youtu.be/jCWcGUU9Xt8) / [English](https://youtu.be/jesBYTcOEyo) | [2026-12-03_KEEP](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_KEEP) |
 | 2026-12-03 | WeGen2 / 同一模型看圖、畫圖與改圖 | [arXiv 2612.01618](https://arxiv.org/abs/2612.01618) | — / — | [2026-12-03_WeGen2](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WeGen2) |
 | 2026-12-03 | World Turing Machine / 用記憶猜房間的新視角 | [arXiv 2612.00140](https://arxiv.org/abs/2612.00140) | — / — | [2026-12-03_WorldTuringMachine](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-03_WorldTuringMachine) |
-| 2026-12-05 | ZoomLynx / 看圖時，該放大哪裡？ | [arXiv 2611.40816](https://arxiv.org/abs/2611.40816) | — / — | [2026-12-05_ZoomLynx](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-05_ZoomLynx) |
+| 2026-12-05 | ZoomLynx / 看圖時，該放大哪裡？ | [arXiv 2611.40816](https://arxiv.org/abs/2611.40816) | [中文](https://youtu.be/_rivbcMq_Dg) / [English](https://youtu.be/zQtMl1jQ8hA) | [2026-12-05_ZoomLynx](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-05_ZoomLynx) |
