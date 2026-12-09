@@ -20,6 +20,7 @@ Each release’s Source code archives are added automatically by GitHub and cont
 
 | 日期 Date | 論文 Paper | arXiv | YouTube | 下載 Download |
 |---|---|---|---|---|
+| 2026-12-10 | Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion | [arXiv 2612.05042](https://arxiv.org/abs/2612.05042) | — / — | [2026-12-10_EffectAwareLayers](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-10_EffectAwareLayers) |
 | 2026-12-09 | CostAwareRouting / 怎麼替每筆請求選模型 | [arXiv 2612.07500](https://arxiv.org/abs/2612.07500) | — / — | [2026-12-09_CostAwareRouting](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-09_CostAwareRouting) |
 | 2026-12-08 | VisionProbe / 給影像模型看示範 | [arXiv 2612.04585](https://arxiv.org/abs/2612.04585) | — / — | [2026-12-08_VisionProbe](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-08_VisionProbe) |
 | 2026-12-07 | Rethinking Text Simplification Evaluation as Preference Learning | [arXiv 2612.06254](https://arxiv.org/abs/2612.06254) | — / — | [2026-12-07_SimpleScore](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-07_SimpleScore) |
