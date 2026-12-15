@@ -82,3 +82,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-14 | Frame Attention / 影片生成，哪些地方要精算 | [arXiv 2612.16349](https://arxiv.org/abs/2612.16349) | — / — | [2026-12-14_FrameAttention](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-14_FrameAttention) |
 | 2026-12-15 | OpenOCRv2 / 先找文字，再辨識 | [arXiv 2612.19433](https://arxiv.org/abs/2612.19433) | — / — | [2026-12-15_OpenOCRv2](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-15_OpenOCRv2) |
 | 2026-12-15 | PhysHow / 把操作指南變成機器人練習場 | [arXiv 2612.17324](https://arxiv.org/abs/2612.17324) | — / — | [2026-12-15_PhysHow](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-15_PhysHow) |
+| 2026-12-16 | MAGE / 照片裡的物件可以當尺 | [arXiv 2612.17342](https://arxiv.org/abs/2612.17342) | — / — | [2026-12-16_MAGE](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-16_MAGE) |
