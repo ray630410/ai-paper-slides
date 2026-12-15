@@ -80,3 +80,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-10 | MintZero / 多個微調，不用一起等 | [arXiv 2612.15016](https://arxiv.org/abs/2612.15016) | — / — | [2026-12-10_MintZero](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-10_MintZero) |
 | 2026-12-12 | Perdura / 模型做決定，系統存狀態 | [arXiv 2612.05288](https://arxiv.org/abs/2612.05288) | — / — | [2026-12-12_Perdura](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-12_Perdura) |
 | 2026-12-14 | Frame Attention / 影片生成，哪些地方要精算 | [arXiv 2612.16349](https://arxiv.org/abs/2612.16349) | — / — | [2026-12-14_FrameAttention](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-14_FrameAttention) |
+| 2026-12-15 | OpenOCRv2 / 先找文字，再辨識 | [arXiv 2612.19433](https://arxiv.org/abs/2612.19433) | — / — | [2026-12-15_OpenOCRv2](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-15_OpenOCRv2) |
