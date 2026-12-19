@@ -83,3 +83,4 @@ Each release’s Source code archives are added automatically by GitHub and cont
 | 2026-12-15 | OpenOCRv2 / 先找文字，再辨識 | [arXiv 2612.19433](https://arxiv.org/abs/2612.19433) | [中文](https://youtu.be/stZvEaE9FLs) / [English](https://youtu.be/37pHGKE8T6o) | [2026-12-15_OpenOCRv2](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-15_OpenOCRv2) |
 | 2026-12-15 | PhysHow / 把操作指南變成機器人練習場 | [arXiv 2612.17324](https://arxiv.org/abs/2612.17324) | — / — | [2026-12-15_PhysHow](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-15_PhysHow) |
 | 2026-12-16 | MAGE / 照片裡的物件可以當尺 | [arXiv 2612.17342](https://arxiv.org/abs/2612.17342) | — / — | [2026-12-16_MAGE](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-16_MAGE) |
+| 2026-12-19 | AASIST4 / 辨識合成語音有多難 | [arXiv 2612.23279](https://arxiv.org/abs/2612.23279) | — / — | [2026-12-19_AASIST4](https://github.com/ray630410/ai-paper-slides/releases/tag/2026-12-19_AASIST4) |
